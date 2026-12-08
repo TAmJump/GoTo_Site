@@ -220,3 +220,16 @@ textarea { min-height: 180px; resize: vertical; }
   .media-frame { border-radius: 20px; }
   .media-frame::after { border-radius: 20px; }
 }
+
+/* サービス帯（life.115en.com 連携） */
+.svc-band { border-top: 1px solid var(--primary); }
+.svc-head .kicker { margin: 0; }
+.svc-head { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.svc-band h2 { margin: 0 0 18px; }
+.svc-lead { max-width: 720px; margin: 0 0 36px; }
+.svc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 32px; }
+.svc-item { display: grid; gap: 8px; padding: 24px 22px; border: 1px solid var(--indigo); border-left: 4px solid var(--primary); color: var(--indigo); text-decoration: none; transition: transform .2s ease, border-color .2s ease; }
+.svc-item:hover { transform: translateY(-2px); border-color: var(--primary); }
+.svc-en { font-weight: 900; font-size: 18px; letter-spacing: .04em; }
+.svc-jp { font-size: 13px; opacity: .8; }
+@media (max-width: 760px) { .svc-grid { grid-template-columns: 1fr; } }
