@@ -353,3 +353,16 @@ textarea { min-height: 180px; resize: vertical; }
 .scene-grid .t1 img{box-shadow:-14px 14px 0 var(--primary)}
 .scene-grid .t2 img{box-shadow:14px 14px 0 var(--indigo)}
 @media (max-width:860px){.scene-grid .t1,.scene-grid .t3{grid-column:1/-1!important}.scene-grid .t2{grid-column:1/-1!important}}
+
+/* 色の帯 */
+.band{background:#F8B500;color:#2B5082;border-color:transparent!important}
+.band .kicker{color:#2B5082;opacity:.75}
+.band h2,.band p,.band .muted{color:#2B5082}
+.band .btn-primary{background:#2B5082;border-color:#2B5082;color:#fff}
+.band .btn-secondary{border-color:#2B5082;color:#2B5082}
+.band .scene-grid img{border-color:#2B5082}
+.band .scene-grid .t1 img{box-shadow:-14px 14px 0 #fff}
+.band .scene-grid .t2 img{box-shadow:14px 14px 0 #2B5082}
+.band .scene-grid .t3 img{box-shadow:14px -14px 0 #fff}
+.band .scene-grid figcaption{color:#2B5082}
+.scenes.band h2{font-size:clamp(34px,5vw,64px);font-weight:900;letter-spacing:-.03em}
