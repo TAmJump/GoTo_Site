@@ -242,3 +242,51 @@ textarea { min-height: 180px; resize: vertical; }
 .svc-inside::before, .svc-inside::after { content: ''; flex: 1; height: 1px; background: rgba(43,80,130,.3); }
 .svc-map .svc-grid { margin-bottom: 0; }
 @media (max-width: 760px) { .svc-pillars span { font-size: 14px; } .svc-map { padding: 16px; } }
+
+/* トップ（GMS型） */
+.impact,.netwrap{--hero-bg:#F8B500;--hero-ink:#2B5082;--fg:#2B5082;--muted:rgba(43,80,130,.74);--line:rgba(43,80,130,.16);--en:-apple-system,BlinkMacSystemFont,'SF Pro Display','Hiragino Sans','Yu Gothic UI',sans-serif}
+.impact h1{font-weight:900;font-size:clamp(40px,7.4vw,108px)}
+.impact .tag span{font-weight:900}
+.impact .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:clamp(24px,3vw,40px)}
+.btn-ink{background:var(--indigo);border-color:var(--indigo);color:#fff}
+.btn-ink-line{background:transparent;border-color:var(--indigo);color:var(--indigo)}
+/* hero（GMS型：一面テーマカラー） */
+.impact{position:relative;overflow:hidden;background:var(--hero-bg);color:var(--hero-ink);min-height:100svh;padding:calc(var(--header-h) + clamp(32px,5vw,72px)) 0 clamp(36px,5vw,64px);display:flex;align-items:center;border:0}
+.impact .inner{position:relative;z-index:1;width:min(calc(100% - 48px),var(--max));margin:0 auto}
+.impact .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:28px 48px}
+.impact h1{margin:0;font-family:var(--en);font-weight:800;font-size:clamp(52px,9vw,128px);line-height:.9;letter-spacing:-.02em}
+.impact .icons{display:grid;grid-template-columns:repeat(3,auto);gap:clamp(16px,3vw,44px);margin:0;padding:0;list-style:none}
+.impact .icons li{display:flex;flex-direction:column;align-items:center;gap:12px}
+.impact .icons img{height:clamp(58px,7.5vw,104px);width:auto}
+.impact .icons b{font-family:var(--en);font-weight:800;font-size:clamp(11px,1.15vw,16px);letter-spacing:.06em}
+.impact .line{display:block;width:calc(100% + 48px);max-width:none;margin:clamp(28px,4vw,52px) -24px 0;height:auto;color:var(--hero-ink)}
+.impact .tag{margin:clamp(22px,3vw,40px) 0 0;font-weight:800;line-height:.95;letter-spacing:-.01em}
+.impact .tag span{display:block;font-size:clamp(30px,4.8vw,68px)}
+.impact .tag svg.inf{display:block;height:clamp(70px,11vw,150px);width:auto;margin:clamp(6px,1vw,14px) 0}
+.impact .tag .big{font-size:clamp(30px,8.4vw,124px);font-weight:900;line-height:1.05;letter-spacing:-.04em}
+.impact .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;margin-top:clamp(28px,4vw,52px);font-family:var(--en);font-weight:700;font-size:clamp(13px,1.3vw,17px);letter-spacing:.5em}
+.impact .base small{font:inherit;letter-spacing:.16em;font-size:.82em}
+.intro{padding-block:clamp(48px,7vw,88px);border-bottom:1px solid var(--line)}
+.intro .lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.intro .lead p{margin:0}
+.intro .name{font-size:clamp(20px,2.4vw,28px);font-weight:700;letter-spacing:.04em}
+.intro .name em{display:block;font-style:normal;font-size:.62em;font-weight:500;color:var(--muted);letter-spacing:.08em;margin-top:6px}
+.intro .desc{color:var(--muted);font-size:15px}
+/* network */
+.netgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--fg);border-left:1px solid var(--line)}
+.netgrid>div{padding:22px 22px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-width:0}
+.netgrid small{display:block;font-family:var(--en);font-weight:700;font-size:11.5px;letter-spacing:.14em;color:var(--muted)}
+.netgrid b{display:block;margin-top:6px;font-size:17px;line-height:1.5}
+.netgrid span{display:block;margin-top:6px;font-size:13.5px;color:var(--muted);line-height:1.75}
+.netgrid .me{background:var(--hero-bg);color:var(--hero-ink)}
+.netgrid .me small,.netgrid .me span{color:inherit;opacity:.82}
+.netgrid .core{grid-column:2;grid-row:2;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border:2px solid var(--fg);margin:-1px}
+.netgrid .core strong{font-family:var(--en);font-weight:800;font-size:clamp(30px,3.6vw,46px);letter-spacing:-.01em;line-height:1}
+.netgrid .core em{font-style:normal;margin-top:8px;font-size:13.5px;font-weight:700}
+@media (max-width:860px){
+  .intro .lead{grid-template-columns:1fr}
+  .impact .icons{justify-content:start}
+  .netgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .netgrid .core{grid-column:1/-1;grid-row:1;padding:28px 16px}
+}
+@media (max-width:440px){.netgrid b{font-size:15px}.netgrid>div{padding:16px 14px 18px}}
