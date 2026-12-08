@@ -327,3 +327,29 @@ textarea { min-height: 180px; resize: vertical; }
   .media-frame.offset::before{left:10px;top:10px;right:-10px;bottom:-10px}
   .media-frame.offset.alt::before{left:-10px;right:10px}
 }
+
+/* NPO：イラストのコラージュを主役にしたトップ */
+.impact.np{align-items:center;padding-bottom:clamp(56px,7vw,96px)}
+.np-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:center}
+.np-eye{margin:0 0 clamp(18px,2.6vw,32px);font-weight:800;font-size:clamp(12px,1.2vw,15px);letter-spacing:.22em;display:flex;gap:16px;flex-wrap:wrap}
+.np-eye span{opacity:.62}
+.impact .np-h{margin:0;font-weight:900;font-size:clamp(44px,5.6vw,90px);line-height:1.04;letter-spacing:-.04em}
+.impact .np-h em{font-style:normal;display:inline-block;background:var(--hero-ink);color:var(--hero-bg);padding:.04em .14em .08em;margin-left:-.14em;line-height:1.08}
+.np-sub{margin:clamp(20px,2.6vw,30px) 0 0;font-weight:800;letter-spacing:.2em;font-size:clamp(13px,1.3vw,16px)}
+.np-collage{position:relative;aspect-ratio:1/1.02}
+.np-collage figure{position:absolute;margin:0}
+.np-collage img{display:block;width:100%;height:auto;border:3px solid var(--hero-ink);background:#fff}
+.np-collage .c1{left:0;top:4%;width:74%;transform:rotate(-3deg);z-index:2;box-shadow:16px 16px 0 var(--hero-ink)}
+.np-collage .c2{left:10%;bottom:0;width:62%;transform:rotate(2.5deg);z-index:3;box-shadow:-14px 14px 0 rgba(43,80,130,.85)}
+.np-collage .c3{right:0;top:0;width:38%;transform:rotate(4deg);z-index:1}
+.np-collage .c3 img{box-shadow:12px 12px 0 #fff}
+@media (max-width:860px){
+  .np-grid{grid-template-columns:1fr}
+  .np-collage{aspect-ratio:1/0.95;margin-top:8px}
+}
+.scene-grid .t1{grid-column:1/8}
+.scene-grid .t2{grid-column:8/13;margin-top:96px}
+.scene-grid .t3{grid-column:3/11;margin-top:8px}
+.scene-grid .t1 img{box-shadow:-14px 14px 0 var(--primary)}
+.scene-grid .t2 img{box-shadow:14px 14px 0 var(--indigo)}
+@media (max-width:860px){.scene-grid .t1,.scene-grid .t3{grid-column:1/-1!important}.scene-grid .t2{grid-column:1/-1!important}}
