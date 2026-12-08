@@ -43,7 +43,7 @@
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const cv = document.getElementById('gl'), stage = document.getElementById('stage');
   const gl = cv.getContext('webgl', { premultipliedAlpha:false, antialias:true });
-  if (!gl || reduce) { cv.remove(); if (reduce) document.getElementById('hint').textContent = '端末の「視差効果を減らす」設定のため、動きは止めています。'; return; }
+  if (!gl) { cv.remove(); return; }
 
   const VS = `attribute vec2 p; varying vec2 uv; void main(){ uv = p*0.5+0.5; uv.y = 1.0-uv.y; gl_Position = vec4(p,0.,1.); }`;
   const FS = `precision highp float;
@@ -99,7 +99,7 @@
     gl.uniform1f(uZoom, 1.06);
     resize(); document.getElementById('fallback').style.visibility = 'hidden';
     const loop = (t) => {
-      if (t - lastInput > 2500) { tx = Math.sin(t/2200)*0.6; ty = Math.cos(t/3100)*0.3; }
+      if (!reduce && t - lastInput > 2500) { tx = Math.sin(t/2200)*0.6; ty = Math.cos(t/3100)*0.3; }
       cx += (tx-cx)*0.08; cy += (ty-cy)*0.08;
       gl.uniform2f(uOff, cx*0.022*amt, cy*0.016*amt);
       gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
